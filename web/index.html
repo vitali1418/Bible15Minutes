@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bible 15 Minutes</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f1e8;
+            color: #2c2418;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.5;
+        }
+
+        button {
+            width: 100%;
+            padding: 16px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 12px;
+            background: #d6a84f;
+            color: white;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #bd913b;
+        }
+
+        .verse {
+            margin-top: 25px;
+            padding: 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📖 Bible 15 Minutes</h1>
+
+    <p>
+        Читай Библию всего 15 минут в день.
+    </p>
+
+    <button onclick="startReading()">
+        📖 Начать чтение
+    </button>
+
+    <button onclick="showVerse()">
+        ✨ Стих дня
+    </button>
+
+    <div id="content"></div>
+
+</div>
+
+<script>
+
+function startReading() {
+    document.getElementById("content").innerHTML = `
+        <div class="verse">
+            <h2>📖 Сегодняшнее чтение</h2>
+            <p>
+                Прочитай следующую главу Библии.
+            </p>
+            <p>
+                ⏱️ Время чтения: около 15 минут
+            </p>
+        </div>
+    `;
+}
+
+function showVerse() {
+    document.getElementById("content").innerHTML = `
+        <div class="verse">
+            <h2>✨ Стих дня</h2>
+            <p>
+                «Всё могу в укрепляющем меня Христе».
+            </p>
+            <p>
+                Филиппийцам 4:13
+            </p>
+        </div>
+    `;
+}
+
+</script>
+
+</body>
+</html>
